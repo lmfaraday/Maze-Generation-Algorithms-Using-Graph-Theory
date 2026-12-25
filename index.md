@@ -1,18 +1,9 @@
-📄 **Full Project Report:**  
-Access the complete project report **[here](https://github.com/lmfaraday/Maze-Generation-Algorithms-Using-Graph-Theory/blob/main/Project%20Report.pdf)**.  
+**Industrial Engineering Graduation Project, Boğaziçi University**
 
----
+This project generates mazes of varying structural complexity with graph algorithms and solves them with classical search methods and a Deep Q-Network (DQN). The mazes are then sampled and analyzed to understand how structural features affect solvability and agent behavior.
 
-💻 **Explore the Code:**  
-Source code are available on the  
-[GitHub Repository](https://github.com/lmfaraday/Maze-Generation-Algorithms-Using-Graph-Theory).  
-Feel free to dive in and explore!
-
----
-
-📌 This is a comprehensive project developed as part of the **Industrial Engineering Graduation Project** at **Boğaziçi University**.
-
-The project focuses on generating mazes of varying structural complexity using **graph-based algorithms**, and solving them through **classical** and **reinforcement learning** techniques in specific **Deep Q-Network (DQN)**. After generation and solution processes, the mazes are **sampled and analyzed** to understand how structural features affect solvability and agent behavior.
+- [Full project report (PDF)](https://github.com/lmfaraday/Maze-Generation-Algorithms-Using-Graph-Theory/blob/main/Project%20Report.pdf)
+- [Source code](https://github.com/lmfaraday/Maze-Generation-Algorithms-Using-Graph-Theory)
 
 ---
 
